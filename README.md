@@ -1,6 +1,7 @@
 # Sly-2-Bandwidth-of-Thieves-Multiplayer-Mod
 My Sly 2 Bandwidth of thieves online multiplayer mod. 
 
+GET TO EPISODE 1 BEFORE STARTING A LOBBY!! 
 
 ok so this is online co-op for sly 2 on the safehouse pc port. play through sly 2 together with your friends over the internet. its not just co-op tho, theres a ton of extra stuff packed in too
 
