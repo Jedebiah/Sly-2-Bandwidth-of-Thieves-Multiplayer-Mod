@@ -1,50 +1,41 @@
-# Sly-2-Bandwidth-of-Thieves-Multiplayer-Mod
-My Sly 2 Bandwidth of thieves online multiplayer mod. 
+IMPORTANT: Use ONLY the USA (NTSC-U) version of Sly 2. Start the game and reach Episode 1 before beginning co-op.
 
-GET TO EPISODE 1 BEFORE STARTING A LOBBY!! 
+# Sly 2: Bandwidth of Thieves
 
-ok so this is online co-op for sly 2 on the safehouse pc port. play through sly 2 together with your friends over the internet. its not just co-op tho, theres a ton of extra stuff packed in too
+Online co-op for Sly 2 on the Safehouse PC port. Play through the game with friends, with extra multiplayer features and community content.
 
-## whats in it
+## What’s included
 
-* online co-op through the whole game
-* your own coins and gadgets so everyone buys their own gear
-* pvp: beat each other up, hit effects, impact sounds and knockouts
-* new abilities and hidden characters, go find them lol
-* character customization: change your outfit colors, belt logo and more at the safehouse mirror
-* the seamless paris safehouse: walk right into it, no loading
-* object builder: press End to place props and lights anywhere in the game. comes with my paris safehouse setup by default
-* teleporters: place them with the builder and link them up in pairs
-* dj table: place it, walk up and pick a song and everyone hears it coming from the booth. drop your own mp3s in the DJ Music folder
-* tvs: place any tv, copy a youtube link and play it, everyone watches it together
-* notifications for joins, leaves, objectives and knockouts, plus usernames
-* auto updater: the game checks for updates when it starts and asks if you want it. it downloads it, installs it and restarts by itself
+- Online co-op throughout the game
+- Separate coins and gadgets for each player
+- PvP, hit effects, impact sounds and knockouts
+- Extra abilities and hidden characters
+- Character customization at the Safehouse mirror
+- A seamless Paris safehouse
+- Object builder for placing props and lights
+- Teleporters, a DJ table and TVs
+- Join, leave, objective and knockout notifications
+- An updater that checks for new versions at game startup
 
-## beta notes
+## Requirements
 
-* you need radmin vpn to play together for now. thats temporary and its getting replaced soon
-* everyone needs the same version
+- A Windows PC
+- The USA (NTSC-U) version of Sly 2: Band of Thieves for PS2, dumped from your own disc as an ISO
+- SafeHouse: https://github.com/FridiNaTor1/SafeHouse/releases (download the portable ZIP)
+- Friends to play with
 
-## what you need
+## Setup
 
-* a windows pc
-* your own copy of sly 2: band of thieves for ps2 as an .iso (usa, europe or japan). dump it from your own disc, i dont give out isos
-* safehouse (free): https://github.com/FridiNaTor1/SafeHouse/releases (grab the portable zip)
-* radmin vpn (free): https://www.radmin-vpn.com
-* friends lol
+1. Unzip SafeHouse Portable somewhere outside `Program Files`, such as `C:\Games\SafeHouse`.
+2. Open SafeHouse, install Sly 2 from your USA (NTSC-U) ISO, and confirm the game runs.
+3. Start Sly 2 and play until you reach Episode 1. Do this before starting co-op.
+4. Download `bandwidthofthieves.zip` from the [releases](../../releases), extract it, and run `Sly2-Online-Setup.exe`. If Windows displays a security prompt, choose **More info** and then **Run anyway**.
+5. In the installer, choose your SafeHouse folder—the folder containing `bin`—and install the mod.
+6. Start Sly 2. If Windows Firewall asks, allow the game on the networks you use.
+7. Pause and press **Shift** (or **R1** on a controller) to open the online menu. One player hosts; other players choose join and follow the in-game connection prompt.
 
-## quick setup
+Everyone should use the same mod version. Fully quit and restart the game after updating.
 
-1. unzip safehouse portable somewhere like `C:\\Games\\SafeHouse` (not program files), open it, install sly 2 from your iso and make sure it runs. then close it
-2. download `bandwidthofthieves.zip` from the [releases](../../releases), unzip it and run `Sly2-Online-Setup.exe`. if windows says it protected your pc click **More info** then **Run anyway** (its just not signed)
-3. hit browse, pick your safehouse folder (the one with the `bin` folder in it) and hit install
-4. everyone installs radmin vpn. one person makes a network (**Network > Create Network**) and shares the name and password, everyone else joins it (**Network > Join Network**)
-5. start sly 2. if windows firewall pops up hit allow and tick both private and public
-6. pause and press **Shift** (or **R1** on controller) for the online menu. one person hosts, everyone else goes to join and types the host's radmin ip (the `26.` number)
+---
 
-the readme in the zip has everything in more detail, including troubleshooting
-
-\---
-
-safehouse isnt mine and none of this is affiliated with or endorsed by sony or sucker punch. you need your own copy of the game
-
+SafeHouse is not mine, and this project is not affiliated with or endorsed by Sony or Sucker Punch. You need your own copy of the game.
